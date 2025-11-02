@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Integrado de Monitoramento ESG IoT - Apresentação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Barra de Progresso -->
+    <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+    </div>
+
+    <!-- Pontos de Navegação -->
+    <div class="nav-dots" id="navDots"></div>
+
+    <!-- Container da Apresentação -->
+    <div class="presentation-container" id="presentationContainer">
+        
+        <!-- Slide 0: Boas-vindas/Título -->
+        <section class="slide active" data-slide="0">
+            <div class="slide-content welcome-slide">
+                <div class="welcome-icon">🌍</div>
+                <h1 class="project-title">Sistema Integrado de Monitoramento ESG IoT</h1>
+                <p class="project-subtitle">Plataforma Tecnológica Inteligente para Ambiental, Social &amp; Governança</p>
+                <div class="welcome-pillars">
+                    <div class="pillar-card" style="border-color: #10B981;">
+                        <span class="pillar-icon">🍃</span>
+                        <h3>Ambiental</h3>
+                        <p>Sustentabilidade &amp; Conservação</p>
+                    </div>
+                    <div class="pillar-card" style="border-color: #3B82F6;">
+                        <span class="pillar-icon">👥</span>
+                        <h3>Social</h3>
+                        <p>Inclusão &amp; Bem-estar</p>
+                    </div>
+                    <div class="pillar-card" style="border-color: #8B5CF6;">
+                        <span class="pillar-icon">🛡️</span>
+                        <h3>Governança</h3>
+                        <p>Conformidade &amp; Transparência</p>
+                    </div>
+                </div>
+                <button class="btn btn--primary start-btn" onclick="goToSlide(1)">Iniciar Apresentação</button>
+            </div>
+        </section>
+
+        <!-- Slide 1: Visão Geral do Projeto -->
+        <section class="slide" data-slide="1">
+            <div class="slide-content">
+                <h2 class="slide-title">1. Visão Geral do Projeto</h2>
+                <h3 class="section-subtitle">Sistema Integrado Inteligente de Monitoramento Ambiental e Sustentabilidade</h3>
+                
+                <div class="overview-grid">
+                    <div class="overview-card">
+                        <h4>Capacidades do Sistema</h4>
+                        <ul>
+                            <li>✓ Monitoramento em tempo real do consumo de energia</li>
+                            <li>✓ Acompanhamento de métricas ambientais (CO2, água, resíduos)</li>
+                            <li>✓ Relatórios automatizados de conformidade</li>
+                            <li>✓ Integração com energias renováveis</li>
+                            <li>✓ Tomada de decisão orientada por dados</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="metrics-container">
+                        <div class="metric-card" style="background: var(--color-bg-3);">
+                            <div class="metric-value">25%</div>
+                            <div class="metric-label">Meta de Redução de CO2</div>
+                            <div class="metric-unit">3 anos</div>
+                        </div>
+                        <div class="metric-card" style="background: var(--color-bg-1);">
+                            <div class="metric-value">20-30%</div>
+                            <div class="metric-label">Economia de Energia</div>
+                            <div class="metric-unit">anual</div>
+                        </div>
+                        <div class="metric-card" style="background: var(--color-bg-5);">
+                            <div class="metric-value">2.5</div>
+                            <div class="metric-label">Payback do Investimento</div>
+                            <div class="metric-unit">anos</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quote-box">
+                    <p>"O que é medido, é gerenciado"</p>
+                </div>
+
+                <div class="pillars-overview">
+                    <div class="pillar-item" style="border-left: 4px solid #10B981;">
+                        <h4>🍃 Ambiental</h4>
+                        <p>Reduzir emissões, otimizar recursos, monitorar qualidade</p>
+                    </div>
+                    <div class="pillar-item" style="border-left: 4px solid #3B82F6;">
+                        <h4>👥 Social</h4>
+                        <p>Segurança, conforto, inclusão e acessibilidade</p>
+                    </div>
+                    <div class="pillar-item" style="border-left: 4px solid #8B5CF6;">
+                        <h4>🛡️ Governança</h4>
+                        <p>Conformidade, transparência e trilhas de auditoria</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 2: Objetivos Específicos -->
+        <section class="slide" data-slide="2">
+            <div class="slide-content">
+                <h2 class="slide-title">2. Objetivos Específicos</h2>
+                <h3 class="section-subtitle">Metas e Objetivos Estratégicos</h3>
+                
+                <div class="objectives-grid">
+                    <div class="objective-card expandable" onclick="toggleExpand(this)">
+                        <div class="card-header">
+                            <span class="objective-icon">⚡</span>
+                            <h4>Eficiência Energética</h4>
+                            <span class="expand-icon">▼</span>
+                        </div>
+                        <div class="card-content">
+                            <ul>
+                                <li>Reduzir consumo de energia em 20-30%</li>
+                                <li>Otimizar sistemas de HVAC e iluminação</li>
+                                <li>Implementar manutenção preditiva</li>
+                                <li>Alcançar certificação ISO 50001</li>
+                            </ul>
+                            <div class="progress-indicator">
+                                <div class="progress-bar-small">
+                                    <div class="progress-fill-small" style="width: 75%;"></div>
+                                </div>
+                                <span class="progress-text">Meta: 75% Concluída</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="objective-card expandable" onclick="toggleExpand(this)">
+                        <div class="card-header">
+                            <span class="objective-icon">🌍</span>
+                            <h4>Sustentabilidade Ambiental</h4>
+                            <span class="expand-icon">▼</span>
+                        </div>
+                        <div class="card-content">
+                            <ul>
+                                <li>Reduzir emissões de CO2 em 25%</li>
+                                <li>Diminuir consumo de água em 15%</li>
+                                <li>Aumentar reciclagem para 80%</li>
+                                <li>Monitorar qualidade do ar e da água</li>
+                            </ul>
+                            <div class="progress-indicator">
+                                <div class="progress-bar-small">
+                                    <div class="progress-fill-small" style="width: 60%;"></div>
+                                </div>
+                                <span class="progress-text">Meta: 60% Concluída</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="objective-card expandable" onclick="toggleExpand(this)">
+                        <div class="card-header">
+                            <span class="objective-icon">👥</span>
+                            <h4>Inclusão Social</h4>
+                            <span class="expand-icon">▼</span>
+                        </div>
+                        <div class="card-content">
+                            <ul>
+                                <li>Registrar incidentes de segurança no trabalho</li>
+                                <li>Monitorar ocupação e conforto</li>
+                                <li>Implementar tecnologia inclusiva</li>
+                                <li>Criar programas de inclusão digital</li>
+                            </ul>
+                            <div class="progress-indicator">
+                                <div class="progress-bar-small">
+                                    <div class="progress-fill-small" style="width: 85%;"></div>
+                                </div>
+                                <span class="progress-text">Meta: 85% Concluída</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="objective-card expandable" onclick="toggleExpand(this)">
+                        <div class="card-header">
+                            <span class="objective-icon">✅</span>
+                            <h4>Governança &amp; Conformidade</h4>
+                            <span class="expand-icon">▼</span>
+                        </div>
+                        <div class="card-content">
+                            <ul>
+                                <li>Garantir conformidade com a LGPD</li>
+                                <li>Manter trilhas de auditoria em tempo real</li>
+                                <li>Gerar relatórios automatizados</li>
+                                <li>Implementar painéis de transparência</li>
+                            </ul>
+                            <div class="progress-indicator">
+                                <div class="progress-bar-small">
+                                    <div class="progress-fill-small" style="width: 90%;"></div>
+                                </div>
+                                <span class="progress-text">Meta: 90% Concluída</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: Componentes Tecnológicos -->
+        <section class="slide" data-slide="3">
+            <div class="slide-content scrollable">
+                <h2 class="slide-title">3. Componentes Tecnológicos &amp; Arquitetônicos</h2>
+                
+                <div class="tech-section">
+                    <button class="subsection-toggle" onclick="toggleSubsection('iot-sensors')">
+                        <span>i. Sensores IoT - Dispositivos de Coleta de Dados</span>
+                        <span class="toggle-icon">▼</span>
+                    </button>
+                    <div class="subsection-content" id="iot-sensors">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Tipo de Sensor</th>
+                                    <th>Dispositivos</th>
+                                    <th>Precisão</th>
+                                    <th>Frequência de Atualização</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Sensores de Energia</strong></td>
+                                    <td>Medidores Inteligentes, Monitores de Qualidade de Energia</td>
+                                    <td>±0.5%</td>
+                                    <td>Tempo real</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Sensores Ambientais</strong></td>
+                                    <td>CO2, Temperatura/Umidade, Qualidade do Ar</td>
+                                    <td>±3-5%</td>
+                                    <td>A cada 5 minutos</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Sensores de Água</strong></td>
+                                    <td>Medidores de Vazão, Monitores de Qualidade</td>
+                                    <td>±1%</td>
+                                    <td>Tempo real</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Sensores de Resíduos</strong></td>
+                                    <td>Nível de Enchimento, Sensores de Peso</td>
+                                    <td>±2%</td>
+                                    <td>A cada 10 minutos</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Sensores de Segurança</strong></td>
+                                    <td>Movimento, Ocupação, Porta/Janela</td>
+                                    <td>±0.1%</td>
+                                    <td>Tempo real</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="tech-section">
+                    <button class="subsection-toggle" onclick="toggleSubsection('networks')">
+                        <span>ii. Redes de Comunicação - Comparação de Protocolos</span>
+                        <span class="toggle-icon">▼</span>
+                    </button>
+                    <div class="subsection-content" id="networks">
+                        <div class="protocol-grid">
+                            <div class="protocol-card">
+                                <h4>MQTT</h4>
+                                <div class="protocol-details">
+                                    <p><strong>Cobertura:</strong> Redes locais</p>
+                                    <p><strong>Taxa:</strong> 10-100 Kbps</p>
+                                    <p><strong>Consumo de energia:</strong> Muito Baixo</p>
+                                    <p><strong>Custo:</strong> Baixo</p>
+                                    <p><strong>Ideal para:</strong> Automação predial</p>
+                                </div>
+                            </div>
+                            <div class="protocol-card">
+                                <h4>NB-IoT</h4>
+                                <div class="protocol-details">
+                                    <p><strong>Cobertura:</strong> Área ampla</p>
+                                    <p><strong>Taxa:</strong> 250 Kbps</p>
+                                    <p><strong>Consumo de energia:</strong> Muito Baixo</p>
+                                    <p><strong>Custo:</strong> Médio</p>
+                                    <p><strong>Ideal para:</strong> Monitoramento remoto</p>
+                                </div>
+                            </div>
+                            <div class="protocol-card">
+                                <h4>5G</h4>
+                                <div class="protocol-details">
+                                    <p><strong>Cobertura:</strong> Áreas urbanas</p>
+                                    <p><strong>Taxa:</strong> 100+ Mbps</p>
+                                    <p><strong>Consumo de energia:</strong> Médio</p>
+                                    <p><strong>Custo:</strong> Alto</p>
+                                    <p><strong>Ideal para:</strong> Aplicações em tempo real</p>
+                                </div>
+                            </div>
+                            <div class="protocol-card">
+                                <h4>Wi-Fi</h4>
+                                <div class="protocol-details">
+                                    <p><strong>Cobertura:</strong> Redes locais</p>
+                                    <p><strong>Taxa:</strong> 1-100 Mbps</p>
+                                    <p><strong>Consumo de energia:</strong> Médio</p>
+                                    <p><strong>Custo:</strong> Baixo</p>
+                                    <p><strong>Ideal para:</strong> Instalações internas</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-section">
+                    <button class="subsection-toggle" onclick="toggleSubsection('platform')">
+                        <span>iii. Arquitetura da Plataforma de Gestão</span>
+                        <span class="toggle-icon">▼</span>
+                    </button>
+                    <div class="subsection-content" id="platform">
+                        <div class="architecture-flow">
+                            <div class="arch-layer">📡 Sensores &amp; Dispositivos</div>
+                            <div class="arch-arrow">↓</div>
+                            <div class="arch-layer">🔄 Edge Computing (Processamento Local)</div>
+                            <div class="arch-arrow">↓</div>
+                            <div class="arch-layer">☁️ Processamento na Nuvem (AWS IoT / Azure / Google Cloud)</div>
+                            <div class="arch-arrow">↓</div>
+                            <div class="arch-layer">🗄️ Data Lake (Análise Histórica)</div>
+                            <div class="arch-arrow">↓</div>
+                            <div class="arch-layer">🤖 Machine Learning (Detecção de Anomalias, Preditivo)</div>
+                            <div class="arch-arrow">↓</div>
+                            <div class="arch-layer">📊 Painéis (Grafana, Power BI)</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-section">
+                    <button class="subsection-toggle" onclick="toggleSubsection('resilience')">
+                        <span>iv. Resiliência &amp; Recuperação</span>
+                        <span class="toggle-icon">▼</span>
+                    </button>
+                    <div class="subsection-content" id="resilience">
+                        <div class="resilience-metrics">
+                            <div class="metric-box">
+                                <div class="metric-number">15 min</div>
+                                <div class="metric-desc">Objetivo de Tempo de Recuperação (RTO)</div>
+                            </div>
+                            <div class="metric-box">
+                                <div class="metric-number">5 min</div>
+                                <div class="metric-desc">Objetivo de Ponto de Recuperação (RPO)</div>
+                            </div>
+                        </div>
+                        <ul class="strategy-list">
+                            <li>✓ Redundância dupla de sensores para medições críticas</li>
+                            <li>✓ Failover automático em segundos</li>
+                            <li>✓ Replicação de backup em múltiplas regiões</li>
+                            <li>✓ Backups incrementais diários &amp; completos semanais</li>
+                            <li>✓ Timers watchdog para monitoramento da saúde do sistema</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="tech-section">
+                    <button class="subsection-toggle" onclick="toggleSubsection('failure')">
+                        <span>v. Impacto de Falhas &amp; Mitigação</span>
+                        <span class="toggle-icon">▼</span>
+                    </button>
+                    <div class="subsection-content" id="failure">
+                        <div class="risk-matrix">
+                            <h4>Pontos Críticos:</h4>
+                            <div class="critical-points">
+                                <span class="badge badge-error">Monitoramento de Energia</span>
+                                <span class="badge badge-error">Sensores de Segurança</span>
+                                <span class="badge badge-error">Dados de Conformidade</span>
+                            </div>
+                            <h4 style="margin-top: 1rem;">Estratégias de Mitigação:</h4>
+                            <ul>
+                                <li>Verificações contínuas de integridade em tempo real</li>
+                                <li>Alertas multi-canal (email, SMS, painel)</li>
+                                <li>Playbooks automáticos de resposta a incidentes</li>
+                                <li>Avaliação de probabilidade vs. impacto de riscos</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-section">
+                    <button class="subsection-toggle" onclick="toggleSubsection('scalability')">
+                        <span>vi. Design de Escalabilidade</span>
+                        <span class="toggle-icon">▼</span>
+                    </button>
+                    <div class="subsection-content" id="scalability">
+                        <p><strong>Abordagem:</strong> Arquitetura modular com conteinerização Docker</p>
+                        <div class="scalability-features">
+                            <div class="feature-item">📦 Adicionar sensores/zonas sem redesenho</div>
+                            <div class="feature-item">⚖️ Balanceamento de carga entre servidores</div>
+                            <div class="feature-item">🗂️ Sharding e particionamento de banco de dados</div>
+                            <div class="feature-item">📈 Projeções de crescimento: 3, 5, 10 anos</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tech-section">
+                    <button class="subsection-toggle" onclick="toggleSubsection('fault-tolerance')">
+                        <span>vii. Mecanismos de Tolerância a Falhas</span>
+                        <span class="toggle-icon">▼</span>
+                    </button>
+                    <div class="subsection-content" id="fault-tolerance">
+                        <ul class="tolerance-list">
+                            <li><strong>Tolerância a Falhas Bizantinas:</strong> Validação multi-sensor</li>
+                            <li><strong>Replicação de Dados:</strong> 3+ cópias em locais diferentes</li>
+                            <li><strong>Redundância de Sensores:</strong> Primário + backup para pontos críticos</li>
+                            <li><strong>Padrão Circuit Breaker:</strong> Prevenir falhas em cascata</li>
+                            <li><strong>Degradação Graciosa:</strong> Operar em capacidade reduzida</li>
+                            <li><strong>Buffer de Mensagens:</strong> Armazenamento temporário durante problemas de rede</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 4: Estágios de Implementação -->
+        <section class="slide" data-slide="4">
+            <div class="slide-content scrollable">
+                <h2 class="slide-title">4. Estágios de Implementação</h2>
+                <h3 class="section-subtitle">Cronograma de Implantação em Fases</h3>
+                
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker" style="background: #10B981;">0</div>
+                        <div class="timeline-content">
+                            <h4>Fase 0: Planejamento</h4>
+                            <p class="phase-duration">Mês 0-1</p>
+                            <ul>
+                                <li>Engajamento das partes interessadas</li>
+                                <li>Definição de requisitos</li>
+                                <li>Alocação de orçamento</li>
+                                <li>Seleção de fornecedores</li>
+                            </ul>
+                            <div class="progress-bar-small">
+                                <div class="progress-fill-small" style="width: 0%; background: #10B981;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker" style="background: #3B82F6;">1</div>
+                        <div class="timeline-content">
+                            <h4>Fase 1: Projeto Piloto</h4>
+                            <p class="phase-duration">Mês 1-3</p>
+                            <ul>
+                                <li>Implantar 20% da infraestrutura</li>
+                                <li>Testar em 1-2 áreas</li>
+                                <li>Medir métricas de referência</li>
+                                <li>Identificar otimizações</li>
+                            </ul>
+                            <div class="progress-bar-small">
+                                <div class="progress-fill-small" style="width: 20%; background: #3B82F6;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker" style="background: #F59E0B;">2</div>
+                        <div class="timeline-content">
+                            <h4>Fase 2: Validação</h4>
+                            <p class="phase-duration">Mês 3-5</p>
+                            <ul>
+                                <li>Analisar resultados do piloto</li>
+                                <li>Refinar configurações</li>
+                                <li>Treinar pessoal</li>
+                                <li>Resolver problemas</li>
+                            </ul>
+                            <div class="progress-bar-small">
+                                <div class="progress-fill-small" style="width: 50%; background: #F59E0B;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker" style="background: #8B5CF6;">3</div>
+                        <div class="timeline-content">
+                            <h4>Fase 3: Implantação Completa</h4>
+                            <p class="phase-duration">Mês 5-8</p>
+                            <ul>
+                                <li>Implantar restante da infraestrutura</li>
+                                <li>Integrar todos os sistemas</li>
+                                <li>Testes abrangentes</li>
+                                <li>Onboarding da equipe</li>
+                            </ul>
+                            <div class="progress-bar-small">
+                                <div class="progress-fill-small" style="width: 100%; background: #8B5CF6;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker" style="background: #10B981;">4</div>
+                        <div class="timeline-content">
+                            <h4>Fase 4: Otimização</h4>
+                            <p class="phase-duration">Mês 8+</p>
+                            <ul>
+                                <li>Monitorar desempenho</li>
+                                <li>Implementar modelos de ML</li>
+                                <li>Manutenção regular</li>
+                                <li>Auditorias periódicas</li>
+                            </ul>
+                            <div class="progress-bar-small">
+                                <div class="progress-fill-small" style="width: 100%; background: #10B981;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 5: Benefícios Esperados -->
+        <section class="slide" data-slide="5">
+            <div class="slide-content scrollable">
+                <h2 class="slide-title">5. Benefícios Esperados</h2>
+                <h3 class="section-subtitle">Impacto Quantificado &amp; ROI</h3>
+                
+                <div class="benefits-section">
+                    <h4 class="benefit-category" style="color: #10B981;">🌱 Benefícios Ambientais</h4>
+                    <div class="benefits-grid">
+                        <div class="benefit-card">
+                            <h5>Redução de Emissões de CO2</h5>
+                            <div class="benefit-metric">25% de redução</div>
+                            <p>1.250 toneladas anuais em 3 anos</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h5>Economia de Energia</h5>
+                            <div class="benefit-metric">20-30%</div>
+                            <p>Redução anual de $150K-200K</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h5>Conservação de Água</h5>
+                            <div class="benefit-metric">15% de redução</div>
+                            <p>500K galões economizados anualmente</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h5>Desvio de Resíduos</h5>
+                            <div class="benefit-metric">80%</div>
+                            <p>Taxa de reciclagem atingida</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="benefits-section">
+                    <h4 class="benefit-category" style="color: #3B82F6;">👥 Benefícios Sociais</h4>
+                    <div class="benefits-grid">
+                        <div class="benefit-card">
+                            <h5>Segurança no Trabalho</h5>
+                            <div class="benefit-metric">40%</div>
+                            <p>Redução de incidentes via monitoramento</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h5>Conforto dos Ocupantes</h5>
+                            <div class="benefit-metric">35%</div>
+                            <p>Melhoria na qualidade do ar</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h5>Acesso Inclusivo</h5>
+                            <div class="benefit-metric">100%</div>
+                            <p>Conformidade com acessibilidade</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h5>Engajamento dos Funcionários</h5>
+                            <div class="benefit-metric">60%</div>
+                            <p>Participação em programas de sustentabilidade</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="benefits-section">
+                    <h4 class="benefit-category" style="color: #8B5CF6;">🛡️ Benefícios de Governança</h4>
+                    <div class="benefits-grid">
+                        <div class="benefit-card">
+                            <h5>Taxa de Conformidade</h5>
+                            <div class="benefit-metric">100%</div>
+                            <p>Aderência regulatória via automação</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h5>Transparência</h5>
+                            <div class="benefit-metric">Tempo real</div>
+                            <p>Acesso a painéis para stakeholders</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h5>Eficiência de Auditoria</h5>
+                            <div class="benefit-metric">70%</div>
+                            <p>Redução de tempo via automação</p>
+                        </div>
+                        <div class="benefit-card">
+                            <h5>Gestão de Riscos</h5>
+                            <div class="benefit-metric">90%</div>
+                            <p>Taxa de detecção precoce de problemas</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="benefits-section">
+                    <h4 class="benefit-category" style="color: #F59E0B;">💰 Benefícios Financeiros</h4>
+                    <div class="financial-summary">
+                        <div class="financial-card">
+                            <h5>Prazo de ROI</h5>
+                            <div class="financial-value">Payback em 2.5 anos</div>
+                            <p>VPL (5 anos): $1.2M positivo</p>
+                        </div>
+                        <div class="financial-card">
+                            <h5>Economia Anual</h5>
+                            <div class="financial-value">$300-400K</div>
+                            <p>Energia, resíduos, redução de manutenção</p>
+                        </div>
+                        <div class="financial-card">
+                            <h5>Receita Adicional</h5>
+                            <div class="financial-value">$50-100K</div>
+                            <p>Certificações de edifícios sustentáveis</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 6: Segurança & Privacidade -->
+        <section class="slide" data-slide="6">
+            <div class="slide-content scrollable">
+                <h2 class="slide-title">6. Segurança &amp; Privacidade</h2>
+                <h3 class="section-subtitle">Quadro Abrangente de Proteção</h3>
+                
+                <div class="security-grid">
+                    <div class="security-card">
+                        <h4>🔒 Proteção de Dados</h4>
+                        <ul>
+                            <li>Criptografia AES-256 em repouso</li>
+                            <li>TLS 1.3 para dados em trânsito</li>
+                            <li>Certificados digitais X.509</li>
+                            <li>Gerenciamento de chaves HSM</li>
+                        </ul>
+                    </div>
+
+                    <div class="security-card">
+                        <h4>🔐 Autenticação &amp; Acesso</h4>
+                        <ul>
+                            <li>Autenticação de dispositivos OAuth 2.0</li>
+                            <li>Autenticação Multifator (MFA)</li>
+                            <li>Controle de Acesso baseado em Funções (RBAC)</li>
+                            <li>Arquitetura Zero Trust</li>
+                        </ul>
+                    </div>
+
+                    <div class="security-card">
+                        <h4>⚖️ Conformidade LGPD</h4>
+                        <ul>
+                            <li>Princípios de minimização de dados</li>
+                            <li>Aplicação de limitação de finalidade</li>
+                            <li>Direitos dos titulares (acesso, exclusão)</li>
+                            <li>Gerenciamento de consentimento explícito</li>
+                            <li>Notificação de violação em 72 horas</li>
+                        </ul>
+                    </div>
+
+                    <div class="security-card">
+                        <h4>👁️ Monitoramento &amp; Detecção</h4>
+                        <ul>
+                            <li>Sistema de Detecção de Intrusões (IDS)</li>
+                            <li>Detecção de anomalias baseada em ML</li>
+                            <li>Logs de auditoria completos (retenção de 1 ano)</li>
+                            <li>Testes de penetração trimestrais</li>
+                            <li>Equipe de operações de segurança 24/7</li>
+                        </ul>
+                    </div>
+
+                    <div class="security-card">
+                        <h4>🛡️ Segurança da Infraestrutura</h4>
+                        <ul>
+                            <li>Proteção por firewall em múltiplas camadas</li>
+                            <li>Acesso remoto criptografado via VPN</li>
+                            <li>Acesso físico controlado</li>
+                            <li>Segmentação de rede</li>
+                            <li>Proteção contra DDoS &amp; limitação de taxa</li>
+                        </ul>
+                    </div>
+
+                    <div class="security-card">
+                        <h4>📋 Privacidade &amp; Treinamento</h4>
+                        <ul>
+                            <li>Divulgação da política de privacidade</li>
+                            <li>Treinamento obrigatório de segurança</li>
+                            <li>Simulados de resposta a incidentes</li>
+                            <li>Avaliações de impacto de privacidade</li>
+                            <li>Políticas de retenção de dados</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="security-metrics">
+                    <h4>Métricas de Desempenho de Segurança</h4>
+                    <div class="metrics-dashboard">
+                        <div class="dashboard-metric">
+                            <div class="metric-circle" style="--percent: 100;">100%</div>
+                            <p>Cobertura de Criptografia</p>
+                        </div>
+                        <div class="dashboard-metric">
+                            <div class="metric-circle" style="--percent: 99.9;">99.9%</div>
+                            <p>Sucesso de Autenticação</p>
+                        </div>
+                        <div class="dashboard-metric">
+                            <div class="metric-circle" style="--percent: 100;">100%</div>
+                            <p>Conformidade LGPD</p>
+                        </div>
+                        <div class="dashboard-metric">
+                            <div class="metric-circle" style="--percent: 95;">95%</div>
+                            <p>Pontuação de Segurança</p>
+                        </div>
+                    </div>
+                    <div class="response-time">
+                        <h5>Tempo de Resposta a Incidentes</h5>
+                        <div class="time-metric">&lt; 15 minutos</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Controles de Navegação -->
+    <div class="nav-controls">
+        <button class="nav-btn" id="prevBtn" onclick="previousSlide()">← Anterior</button>
+        <button class="nav-btn nav-btn-primary" id="nextBtn" onclick="nextSlide()">Próximo →</button>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="presentation-footer">
+        <div class="footer-content">
+            <span class="footer-project">Sistema Integrado de Monitoramento ESG IoT</span>
+            <span class="footer-date">Novembro 2025</span>
+            <span class="footer-slide" id="slideNumber">Slide 0 de 6</span>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
